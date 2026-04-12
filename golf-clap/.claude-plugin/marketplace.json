@@ -1,0 +1,14 @@
+{
+  "name": "golf-clap",
+  "owner": {
+    "name": "TheVeryNearFuture"
+  },
+  "plugins": [
+    {
+      "name": "golf-clap",
+      "source": "./",
+      "description": "Plays a random short sound clip on the first prompt of each Claude Code session.",
+      "version": "0.1.0"
+    }
+  ]
+}

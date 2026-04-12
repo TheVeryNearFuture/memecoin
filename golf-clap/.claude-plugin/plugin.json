@@ -1,0 +1,10 @@
+{
+  "name": "golf-clap",
+  "version": "0.1.0",
+  "description": "Plays a random short sound clip on the first prompt of each Claude Code session — a polite golf clap to kick things off.",
+  "author": {
+    "name": "TheVeryNearFuture"
+  },
+  "keywords": ["sound", "audio", "notifications", "ambient"],
+  "license": "MIT"
+}
