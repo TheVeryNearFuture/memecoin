@@ -1,0 +1,9 @@
+[project]
+name = "avocado-price-tracker"
+version = "0.2.0"
+description = "Polls free avocado pricing sources (AU + SG), normalises FX, and computes the destination + timing decision."
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "openpyxl>=3.1"]
+
+[tool.setuptools.packages.find]
+include = ["price_tracker*"]

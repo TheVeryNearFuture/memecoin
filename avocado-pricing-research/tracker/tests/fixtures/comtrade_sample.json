@@ -1,0 +1,7 @@
+{
+  "data": [
+    {"period": "202501", "partnerISO": "AUS", "partnerDesc": "Australia", "primaryValue": 112000, "netWgt": 30000},
+    {"period": "202501", "partnerISO": "PER", "partnerDesc": "Peru", "primaryValue": 150000, "netWgt": 55000},
+    {"period": "202502", "partnerISO": "AUS", "partnerDesc": "Australia", "primaryValue": 134000, "netWgt": 40000}
+  ]
+}

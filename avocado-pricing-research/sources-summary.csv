@@ -1,0 +1,30 @@
+market,source_name,url,data_type,grade_granularity,size_granularity,frequency,lag,access_model,indicative_cost_usd,reliability_1to5,notes
+AU,Avocados Australia Retail Pricing,https://avocado.org.au/our-programs/supply-chain-data/retail-pricing/,retail,variety,coarse,weekly_wed,~1 day,free,0,4,Coles/Woolworths/independents BNE/SYD/MEL/PER
+AU,Avocados Australia Infocado,https://avocado.org.au/our-programs/supply-chain-data/infocado/,volume,variety+pack+size,full,weekly+quarterly,days,contributor_subscription,contact_data@avocado.org.au,5,Volume leading indicator; no direct price
+AU,ABARES Weekly Commodity Price Update,https://www.agriculture.gov.au/abares/data/weekly-commodity-price-update/australian-horticulture-prices,wholesale,variety,per_carton,weekly,days,free_gov,0,5,Melbourne Wholesale Markets
+AU,Hort Innovation AV22016/AV20000,https://www.horticulture.com.au/growers/help-your-business-grow/research-reports-publications-fact-sheets-and-more/av20000/,industry_report,n/a,n/a,periodic,weeks,free,0,5,Macro context
+AU,Brisbane Markets,https://brisbanemarkets.com.au,wholesale_hub,via_agent,via_agent,daily,realtime,relationship,0,5,Need broker for daily grade prices
+AU,Sydney Markets,https://www.sydneymarkets.com.au,wholesale_hub,via_agent,via_agent,daily,realtime,relationship,0,5,Need broker for daily grade prices
+AU,Melbourne Markets,https://www.melbournemarkets.com.au,wholesale_hub,via_agent,via_agent,daily,realtime,relationship,0,5,Need broker for daily grade prices
+AU,Tridge AU Fresh Avocado,https://www.tridge.com/intelligences/avocado/AU/price,wholesale+farmgate,variety,limited,daily,realtime,paid,3000-15000/yr,4,Aggregated; Premium for API
+AU,Foodbomb,https://www.foodbomb.com.au/wholesale-products/hass-avocados,b2b_wholesale,variety,per_carton,daily,realtime,free_with_account,0,3,HoReCa spot
+AU,Selina Wamucii AU,https://www.selinawamucii.com/insights/prices/australia/avocados/,indicative,none,none,daily,realtime,free,0,2,Cross-check only
+AU,IndexBox AU Avocado Report,https://www.indexbox.io/store/australia-avocados-market-report-analysis-and-forecast-to-2025/,market_report,n/a,n/a,annual,months,paid_per_report,1000-3000,3,Macro only
+SG,SingStat Table Builder HS 080440,https://tablebuilder.singstat.gov.sg,import_cif,none,none,monthly,4-6 weeks,free_official,0,5,Unit value by origin; best free structural benchmark
+SG,UN Comtrade HS 080440,https://comtradeplus.un.org,import_cif,none,none,monthly,weeks,free_api,0,5,Mirror of SingStat; easy API
+SG,ITC TradeMap HS 080440,https://www.trademap.org,import_cif,none,none,monthly,weeks,free_registration,0,5,Easy country comparisons
+SG,SFA Pasir Panjang Wholesale Centre,https://www.sfa.gov.sg/wholesale-markets-fishery-ports/wholesale-markets/information-on-pasir-panjang-wholesale-centre,regulatory_info,none,none,n/a,n/a,free,0,5,No price bulletin; importer directory
+SG,Tridge SG Fresh Avocado,https://www.tridge.com/market-overview/fresh-avocado,wholesale,variety,limited,daily,realtime,paid,3000-15000/yr,4,Origin breakdown AU/PE/MX/NZ
+SG,Mintec/Expana,https://www.mintecglobal.com,benchmark_price,variety,per_package,weekly_monthly,days,paid_enterprise,10000-50000/yr,5,MBP methodology; overkill for single-commodity
+SG,Agronometrics,https://www.agronometrics.com,wholesale,variety,per_package,daily,realtime,paid_after_trial,14-day_trial_then_paid,4,US-native; SG not covered
+SG,IndexBox SG Avocado,https://www.indexbox.io/search/avocado-price-singapore/,market_report,none,none,annual_quarterly,months,paid_per_report,1000-3000,3,Long-horizon context
+SG,Freshela Exporters SG,https://www.freshelaexporters.com/avocado/prices/singapore/,wholesale_indicative,origin,none,monthly,weeks,free,0,3,Exporter-published; triangulation
+SG,Selina Wamucii SG,https://www.selinawamucii.com/insights/prices/singapore/avocados/,indicative,none,none,daily,realtime,free,0,2,Cross-check only
+SG,Vitafresh importer,https://vitafresh.com.sg,importer_quote,full_grade+size,full,daily_quote,realtime,relationship,0,5,AU-produce specialist at PPWC
+SG,SFI Foods importer,https://www.sfifoods.com.sg,importer_quote,full_grade+size,full,daily_quote,realtime,relationship,0,5,Broad fresh produce PPWC importer
+SG,Ban Choon Marketing importer,https://www.banchoon.com,importer_quote,full_grade+size,full,daily_quote,realtime,relationship,0,5,Large PPWC fresh produce importer
+SG,YaYa Papaya,https://yayapapaya.com.sg,retail+wholesale,full_grade+size,full,daily,realtime,relationship,0,4,Retail but sources wholesale
+SG,FairPrice retail,https://www.fairprice.com.sg,retail_scrape,size_inferred,from_listing,daily,realtime,free_scrape_tos,0,3,Daily retail scrape proxy
+SG,RedMart retail,https://www.lazada.sg/shop-groceries-redmart/,retail_scrape,size_inferred,from_listing,daily,realtime,free_scrape_tos,0,3,Daily retail scrape proxy
+SG,Cold Storage retail,https://coldstorage.com.sg,retail_scrape,size_inferred,from_listing,daily,realtime,free_scrape_tos,0,3,Daily retail scrape proxy
+GLOBAL,Frankfurter FX (ECB),https://www.frankfurter.app,fx_rates,n/a,n/a,daily,1 day,free_api_no_key,0,5,AUD/SGD/USD daily reference rates for netback normalisation

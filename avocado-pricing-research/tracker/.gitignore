@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/price_log.csv
+data/manual/
+.pytest_cache/
+*.egg-info/

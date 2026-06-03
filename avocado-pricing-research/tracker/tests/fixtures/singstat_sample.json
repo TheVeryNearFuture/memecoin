@@ -1,0 +1,14 @@
+{
+  "Data": {
+    "row": [
+      {"rowText": "Australia (SGD)", "columns": [
+        {"key": "2025 Jan", "value": "150000"},
+        {"key": "2025 Feb", "value": "180000"}]},
+      {"rowText": "Australia (kg)", "columns": [
+        {"key": "2025 Jan", "value": "30000"},
+        {"key": "2025 Feb", "value": "40000"}]},
+      {"rowText": "Peru (SGD)", "columns": [{"key": "2025 Jan", "value": "200000"}]},
+      {"rowText": "Peru (kg)", "columns": [{"key": "2025 Jan", "value": "55000"}]}
+    ]
+  }
+}
